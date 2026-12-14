@@ -1,0 +1,139 @@
+[
+ {
+  "ATP": 316.23,
+  "obs": [
+   1,
+   2
+  ],
+  "dmu": 23.463800653010107,
+  "phi_exact": 2.384195414341446e-16,
+  "cmin": -0.022851713628387074,
+  "tstar_s": 0.00734243742385608,
+  "nu_two_point_exact": 0.04570342725677415,
+  "dmu_low_two_point_exact": 1.0704344821867584,
+  "tv": [
+   {
+    "M_pairs": 10000,
+    "molecule_time_s": 146.8487484771216,
+    "nu_hat_mean": 0.04681946466711527,
+    "finite_sample_detect_frac": 0.0,
+    "finite_sample_dmu_low_median": 0.0,
+    "asymptotic_detect_frac": 0.4,
+    "asymptotic_dmu_low_median": 0.0
+   },
+   {
+    "M_pairs": 30000,
+    "molecule_time_s": 440.5462454313648,
+    "nu_hat_mean": 0.044701812161404696,
+    "finite_sample_detect_frac": 0.0,
+    "finite_sample_dmu_low_median": 0.0,
+    "asymptotic_detect_frac": 1.0,
+    "asymptotic_dmu_low_median": 0.817902646052512
+   },
+   {
+    "M_pairs": 100000,
+    "molecule_time_s": 1468.487484771216,
+    "nu_hat_mean": 0.04408124646603504,
+    "finite_sample_detect_frac": 0.0,
+    "finite_sample_dmu_low_median": 0.0,
+    "asymptotic_detect_frac": 1.0,
+    "asymptotic_dmu_low_median": 0.9117946754890784
+   },
+   {
+    "M_pairs": 300000,
+    "molecule_time_s": 4405.462454313648,
+    "nu_hat_mean": 0.04446991178469772,
+    "finite_sample_detect_frac": 0.0,
+    "finite_sample_dmu_low_median": 0.0,
+    "asymptotic_detect_frac": 1.0,
+    "asymptotic_dmu_low_median": 0.9699285746998397
+   },
+   {
+    "M_pairs": 1000000,
+    "molecule_time_s": 14684.874847712159,
+    "nu_hat_mean": 0.045701666550024674,
+    "finite_sample_detect_frac": 0.8,
+    "finite_sample_dmu_low_median": 0.17465874279785837,
+    "asymptotic_detect_frac": 1.0,
+    "asymptotic_dmu_low_median": 1.0251763242912966
+   }
+  ]
+ },
+ {
+  "ATP": 56.23,
+  "obs": [
+   1,
+   2,
+   3
+  ],
+  "dmu": 21.73678127837901,
+  "phi_exact": 5.43976351607423e-14,
+  "cmin": -0.013340295545630309,
+  "tstar_s": 0.022747986286454327,
+  "nu_two_point_exact": 0.026680591091260617,
+  "dmu_low_two_point_exact": 0.8104213990315408,
+  "tv": [
+   {
+    "M_pairs": 10000,
+    "molecule_time_s": 454.95972572908653,
+    "nu_hat_mean": 0.022343464751350857,
+    "finite_sample_detect_frac": 0.0,
+    "finite_sample_dmu_low_median": 0.0,
+    "asymptotic_detect_frac": 0.2,
+    "asymptotic_dmu_low_median": 0.0
+   },
+   {
+    "M_pairs": 30000,
+    "molecule_time_s": 1364.8791771872595,
+    "nu_hat_mean": 0.033853393127435724,
+    "finite_sample_detect_frac": 0.0,
+    "finite_sample_dmu_low_median": 0.0,
+    "asymptotic_detect_frac": 1.0,
+    "asymptotic_dmu_low_median": 0.6477134195367653
+   },
+   {
+    "M_pairs": 100000,
+    "molecule_time_s": 4549.597257290865,
+    "nu_hat_mean": 0.023828105301781463,
+    "finite_sample_detect_frac": 0.0,
+    "finite_sample_dmu_low_median": 0.0,
+    "asymptotic_detect_frac": 1.0,
+    "asymptotic_dmu_low_median": 0.6274179303506328
+   },
+   {
+    "M_pairs": 300000,
+    "molecule_time_s": 13648.791771872597,
+    "nu_hat_mean": 0.02590276405888378,
+    "finite_sample_detect_frac": 0.4,
+    "finite_sample_dmu_low_median": 0.0,
+    "asymptotic_detect_frac": 1.0,
+    "asymptotic_dmu_low_median": 0.6858406047827839
+   },
+   {
+    "M_pairs": 1000000,
+    "molecule_time_s": 45495.97257290866,
+    "nu_hat_mean": 0.02573436307714515,
+    "finite_sample_detect_frac": 1.0,
+    "finite_sample_dmu_low_median": 0.5196727430531651,
+    "asymptotic_detect_frac": 1.0,
+    "asymptotic_dmu_low_median": 0.7331028065232509
+   }
+  ]
+ },
+ {
+  "ATP": 31.62,
+  "obs": [
+   1,
+   4,
+   5,
+   6
+  ],
+  "dmu": 21.161120687856226,
+  "phi_exact": 0.532682935399725,
+  "cmin": 2.2926411658652963e-06,
+  "tstar_s": 0.16520601391657763,
+  "nu_two_point_exact": 0,
+  "dmu_low_two_point_exact": 0.0,
+  "tv": []
+ }
+]

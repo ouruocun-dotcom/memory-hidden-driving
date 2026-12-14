@@ -1,0 +1,24 @@
+{
+ "sector_multicycle": {
+  "graphs": 600,
+  "ratio_above_cQ": 0,
+  "cQ_above_Gamma": 0,
+  "max_cQ_over_Gamma": 0.97707493492631,
+  "median_cQ_over_Gamma": 0.2655694356657965
+ },
+ "three_macrostates": {
+  "networks": 4000,
+  "agree": 4000,
+  "disagree": 0,
+  "transition_cm": 988
+ },
+ "strengthened_angle_bound": {
+  "networks": 400,
+  "violations": 0,
+  "min_ratio": 1.0000328948695985
+ },
+ "four_state_k01_h01": {
+  "dominant_pole": -0.05857864376269051,
+  "hummer_szabo_rate": -0.06666666666666668
+ }
+}

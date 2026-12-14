@@ -1,0 +1,155 @@
+{
+  "reversible": {
+    "networks": 400,
+    "max_schur_residual": 4.766806129335853e-13,
+    "max_interlacing_violation": 0.0,
+    "max_angle_violation": 0.0,
+    "max_stronger_angle_violation": 0.0,
+    "min_weight_eigenvalue": -1.4485858985403367e-12,
+    "max_HS_residual": 7.663145539393652e-13,
+    "max_tail_bound_violation": 2.1316282072803006e-14
+  },
+  "reversible_second_set": {
+    "networks": 400,
+    "failures": {},
+    "min_weak_angle_ratio": 1.000004185517871
+  },
+  "driven_identities": {
+    "networks": 300,
+    "max_laplace_identity_error": 6.110667527536862e-13,
+    "max_hummer_szabo_error": 6.394884621840902e-14
+  },
+  "driven_rings": {
+    "rings": 800,
+    "max_sector_eigenvalue_violation": 0.0,
+    "max_sector_compression_violation": 0.0,
+    "max_schur_residual": 6.974229671105039e-13,
+    "four_state_max_imaginary": 0.0
+  },
+  "toy_model": [
+    {
+      "k": 0.5,
+      "h": 0.1,
+      "kernel_rates": [
+        1.0,
+        1.1
+      ],
+      "kernel_weights_11": [
+        4.721168524617463e-34,
+        0.004999999999999998
+      ],
+      "closed_form_error": 2.6020852139652106e-18,
+      "euler_g": -0.1,
+      "euler_tau": 0.43429448190325187,
+      "euler_sign_alternation": true,
+      "euler_K1_11": 0.005000000000000001
+    },
+    {
+      "k": 0.1,
+      "h": 0.1,
+      "kernel_rates": [
+        0.2,
+        0.3
+      ],
+      "kernel_weights_11": [
+        6.162975822039155e-35,
+        0.005
+      ],
+      "closed_form_error": 8.673617379884035e-19,
+      "euler_g": 0.7000000000000001,
+      "euler_tau": 2.8036732520571297,
+      "euler_sign_alternation": false,
+      "euler_K1_11": 0.005000000000000001
+    },
+    {
+      "k": 0.1,
+      "h": 0.5,
+      "kernel_rates": [
+        0.19999999999999998,
+        0.7
+      ],
+      "kernel_weights_11": [
+        8.666684749742564e-36,
+        0.12499999999999997
+      ],
+      "closed_form_error": 2.7755575615628914e-17,
+      "euler_g": 0.30000000000000004,
+      "euler_tau": 0.8305835450825374,
+      "euler_sign_alternation": false,
+      "euler_K1_11": 0.125
+    }
+  ],
+  "four_state_conventions": [
+    {
+      "k": 0.5,
+      "h": 0.1,
+      "continuous_error": 2.0328790734103208e-17,
+      "euler_error": 1.734723475976807e-18,
+      "exact_sampling_error": 4.336808689942018e-19,
+      "euler_g": -0.1,
+      "euler_tau": 0.43429448190325187
+    },
+    {
+      "k": 0.1,
+      "h": 0.1,
+      "continuous_error": 8.673617379884035e-19,
+      "euler_error": 3.469446951953614e-18,
+      "exact_sampling_error": 3.903127820947816e-18,
+      "euler_g": 0.7000000000000001,
+      "euler_tau": 2.8036732520571297
+    },
+    {
+      "k": 0.1,
+      "h": 0.5,
+      "continuous_error": 7.112366251504909e-17,
+      "euler_error": 4.163336342344337e-17,
+      "exact_sampling_error": 2.0816681711721685e-17,
+      "euler_g": 0.30000000000000004,
+      "euler_tau": 0.8305835450825374
+    }
+  ],
+  "embedding_lmis": {
+    "cases": 200,
+    "feasible": 56,
+    "infeasible": 144,
+    "shifted_margin_checks": 200
+  },
+  "sharp_interface": [
+    {
+      "t": 0.001,
+      "K_LL": 4450.8713164109995,
+      "ratio_to_leading_term": 0.9978837853520455
+    },
+    {
+      "t": 0.0001,
+      "K_LL": 141018.6807154872,
+      "ratio_to_leading_term": 0.9997964147351228
+    },
+    {
+      "t": 1e-05,
+      "K_LL": 4460220.582386984,
+      "ratio_to_leading_term": 0.9999798874990521
+    }
+  ],
+  "truncation_pole_shift": [
+    {
+      "cutoff": 10.0,
+      "pole_shift": -0.0033070876654950412,
+      "first_order_shift": -0.0031620983839599696,
+      "ratio": 1.0458522360564564
+    },
+    {
+      "cutoff": 20.0,
+      "pole_shift": -0.00028471222422091214,
+      "first_order_shift": -0.00028281064348057404,
+      "ratio": 1.006723865541039
+    },
+    {
+      "cutoff": 40.0,
+      "pole_shift": -2.262451458817649e-06,
+      "first_order_shift": -2.2622286249803527e-06,
+      "ratio": 1.0000985019086204
+    }
+  ],
+  "hummer_szabo_negative_offdiagonal_example": null
+}

@@ -1,0 +1,10 @@
+{
+ "networks": 2854,
+ "zero_pole_mismatches": 0,
+ "sector_violations": 0,
+ "universal_violations": 0,
+ "real_spectrum": 1839,
+ "real_spectrum_complex_poles": 112,
+ "largest_phi_over_universal": 0.3533315213512015,
+ "gamma_increasing_in_n": true
+}
