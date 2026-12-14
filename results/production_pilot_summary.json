@@ -1,0 +1,818 @@
+[
+  {
+    "mode": "production",
+    "name": "driven316",
+    "noise": 0.0,
+    "repeats": 2000,
+    "bootstrap": 999,
+    "oracle_lag": 20,
+    "all_nonnegative_pilot_count": 0,
+    "method_failure_count": [
+      0,
+      0,
+      0
+    ],
+    "actual_samples": 2724,
+    "actual_grid_span_s": 0.9993409999999999,
+    "nominal_record_s": 1.0,
+    "protocols": [
+      "pilot25_test75",
+      "oracle_test75",
+      "oracle_test100"
+    ],
+    "summaries": [
+      {
+        "box_target_coverage": {
+          "count": 1973,
+          "rate": 0.9865,
+          "wilson95": [
+            0.9804292069930004,
+            0.9907055060023408
+          ]
+        },
+        "box_positive": {
+          "count": 1867,
+          "rate": 0.9335,
+          "wilson95": [
+            0.9217283654429761,
+            0.9436095545641777
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1881,
+          "rate": 0.9405,
+          "wilson95": [
+            0.9292636881836288,
+            0.9500473931615875
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1974,
+          "rate": 0.987,
+          "wilson95": [
+            0.9810196914827971,
+            0.9911131044652626
+          ]
+        },
+        "box_positive": {
+          "count": 1999,
+          "rate": 0.9995,
+          "wilson95": [
+            0.997173137496734,
+            0.9999117322692946
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1871,
+          "rate": 0.9355,
+          "wilson95": [
+            0.9238775789943181,
+            0.9454526728237107
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1981,
+          "rate": 0.9905,
+          "wilson95": [
+            0.985209616845701,
+            0.9939097597713902
+          ]
+        },
+        "box_positive": {
+          "count": 2000,
+          "rate": 1.0,
+          "wilson95": [
+            0.9980829527187471,
+            1.0
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1866,
+          "rate": 0.933,
+          "wilson95": [
+            0.9211915043498488,
+            0.9431483327045863
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "mode": "production",
+    "name": "driven316",
+    "noise": 0.3,
+    "repeats": 2000,
+    "bootstrap": 999,
+    "oracle_lag": 20,
+    "all_nonnegative_pilot_count": 0,
+    "method_failure_count": [
+      0,
+      0,
+      0
+    ],
+    "actual_samples": 2724,
+    "actual_grid_span_s": 0.9993409999999999,
+    "nominal_record_s": 1.0,
+    "protocols": [
+      "pilot25_test75",
+      "oracle_test75",
+      "oracle_test100"
+    ],
+    "summaries": [
+      {
+        "box_target_coverage": {
+          "count": 1965,
+          "rate": 0.9825,
+          "wilson95": [
+            0.9757598023331724,
+            0.9873902470404188
+          ]
+        },
+        "box_positive": {
+          "count": 1377,
+          "rate": 0.6885,
+          "wilson95": [
+            0.667858710538067,
+            0.7084185626369007
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1880,
+          "rate": 0.94,
+          "wilson95": [
+            0.9287241955068142,
+            0.9495888028856831
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1962,
+          "rate": 0.981,
+          "wilson95": [
+            0.9740295854337363,
+            0.9861262150816984
+          ]
+        },
+        "box_positive": {
+          "count": 1877,
+          "rate": 0.9385,
+          "wilson95": [
+            0.9271069197684702,
+            0.9482118297658712
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1876,
+          "rate": 0.938,
+          "wilson95": [
+            0.9265682210429609,
+            0.9477524455386614
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1968,
+          "rate": 0.984,
+          "wilson95": [
+            0.977500533581828,
+            0.9886437646499192
+          ]
+        },
+        "box_positive": {
+          "count": 1953,
+          "rate": 0.9765,
+          "wilson95": [
+            0.9688912783026572,
+            0.982281775638309
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1879,
+          "rate": 0.9395,
+          "wilson95": [
+            0.9281849047504189,
+            0.9491300106893599
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "mode": "production",
+    "name": "driven1000",
+    "noise": 0.0,
+    "repeats": 2000,
+    "bootstrap": 999,
+    "oracle_lag": 9,
+    "all_nonnegative_pilot_count": 0,
+    "method_failure_count": [
+      0,
+      0,
+      0
+    ],
+    "actual_samples": 2724,
+    "actual_grid_span_s": 0.9993409999999999,
+    "nominal_record_s": 1.0,
+    "protocols": [
+      "pilot25_test75",
+      "oracle_test75",
+      "oracle_test100"
+    ],
+    "summaries": [
+      {
+        "box_target_coverage": {
+          "count": 1960,
+          "rate": 0.98,
+          "wilson95": [
+            0.9728813608112628,
+            0.9852782737987344
+          ]
+        },
+        "box_positive": {
+          "count": 1899,
+          "rate": 0.9495,
+          "wilson95": [
+            0.9390120477558319,
+            0.9582645267383219
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1859,
+          "rate": 0.9295,
+          "wilson95": [
+            0.9174382310555773,
+            0.9399150253298265
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1982,
+          "rate": 0.991,
+          "wilson95": [
+            0.9858179592983872,
+            0.9942995002714224
+          ]
+        },
+        "box_positive": {
+          "count": 2000,
+          "rate": 1.0,
+          "wilson95": [
+            0.9980829527187471,
+            1.0
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1879,
+          "rate": 0.9395,
+          "wilson95": [
+            0.9281849047504189,
+            0.9491300106893599
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1981,
+          "rate": 0.9905,
+          "wilson95": [
+            0.985209616845701,
+            0.9939097597713902
+          ]
+        },
+        "box_positive": {
+          "count": 2000,
+          "rate": 1.0,
+          "wilson95": [
+            0.9980829527187471,
+            1.0
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1878,
+          "rate": 0.939,
+          "wilson95": [
+            0.9276458135951828,
+            0.948671018891877
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "mode": "production",
+    "name": "driven1000",
+    "noise": 0.3,
+    "repeats": 2000,
+    "bootstrap": 999,
+    "oracle_lag": 9,
+    "all_nonnegative_pilot_count": 0,
+    "method_failure_count": [
+      0,
+      0,
+      0
+    ],
+    "actual_samples": 2724,
+    "actual_grid_span_s": 0.9993409999999999,
+    "nominal_record_s": 1.0,
+    "protocols": [
+      "pilot25_test75",
+      "oracle_test75",
+      "oracle_test100"
+    ],
+    "summaries": [
+      {
+        "box_target_coverage": {
+          "count": 1970,
+          "rate": 0.985,
+          "wilson95": [
+            0.9786675621742915,
+            0.9894729019628932
+          ]
+        },
+        "box_positive": {
+          "count": 140,
+          "rate": 0.07,
+          "wilson95": [
+            0.05962257607082104,
+            0.08202608459105641
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1878,
+          "rate": 0.939,
+          "wilson95": [
+            0.9276458135951828,
+            0.948671018891877
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1974,
+          "rate": 0.987,
+          "wilson95": [
+            0.9810196914827971,
+            0.9911131044652626
+          ]
+        },
+        "box_positive": {
+          "count": 411,
+          "rate": 0.2055,
+          "wilson95": [
+            0.18836387636696622,
+            0.22376526448169165
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1883,
+          "rate": 0.9415,
+          "wilson95": [
+            0.9303432888168627,
+            0.9509639584337911
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1972,
+          "rate": 0.986,
+          "wilson95": [
+            0.9798404131888425,
+            0.9902962168537797
+          ]
+        },
+        "box_positive": {
+          "count": 534,
+          "rate": 0.267,
+          "wilson95": [
+            0.24807177185287627,
+            0.2868215721801876
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1877,
+          "rate": 0.9385,
+          "wilson95": [
+            0.9271069197684702,
+            0.9482118297658712
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "mode": "production",
+    "name": "reversible",
+    "noise": 0.0,
+    "repeats": 2000,
+    "bootstrap": 999,
+    "oracle_lag": 80,
+    "all_nonnegative_pilot_count": 70,
+    "method_failure_count": [
+      0,
+      0,
+      0
+    ],
+    "actual_samples": 2724,
+    "actual_grid_span_s": 0.9993409999999999,
+    "nominal_record_s": 1.0,
+    "protocols": [
+      "pilot25_test75",
+      "oracle_test75",
+      "oracle_test100"
+    ],
+    "summaries": [
+      {
+        "box_target_coverage": {
+          "count": 1970,
+          "rate": 0.985,
+          "wilson95": [
+            0.9786675621742915,
+            0.9894729019628932
+          ]
+        },
+        "box_positive": {
+          "count": 30,
+          "rate": 0.015,
+          "wilson95": [
+            0.010527098037106787,
+            0.02133243782570845
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1866,
+          "rate": 0.933,
+          "wilson95": [
+            0.9211915043498488,
+            0.9431483327045863
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1964,
+          "rate": 0.982,
+          "wilson95": [
+            0.9751819578651546,
+            0.9869700085557176
+          ]
+        },
+        "box_positive": {
+          "count": 36,
+          "rate": 0.018,
+          "wilson95": [
+            0.013029991444282343,
+            0.024818042134845376
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1870,
+          "rate": 0.935,
+          "wilson95": [
+            0.9233400064867135,
+            0.9449921623785965
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1961,
+          "rate": 0.9805,
+          "wilson95": [
+            0.9734549739114071,
+            0.985702743651309
+          ]
+        },
+        "box_positive": {
+          "count": 39,
+          "rate": 0.0195,
+          "wilson95": [
+            0.014297256348690963,
+            0.026545026088593004
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1874,
+          "rate": 0.937,
+          "wilson95": [
+            0.9254914002053402,
+            0.9468331004708449
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "mode": "production",
+    "name": "reversible",
+    "noise": 0.3,
+    "repeats": 2000,
+    "bootstrap": 999,
+    "oracle_lag": 80,
+    "all_nonnegative_pilot_count": 6,
+    "method_failure_count": [
+      0,
+      0,
+      0
+    ],
+    "actual_samples": 2724,
+    "actual_grid_span_s": 0.9993409999999999,
+    "nominal_record_s": 1.0,
+    "protocols": [
+      "pilot25_test75",
+      "oracle_test75",
+      "oracle_test100"
+    ],
+    "summaries": [
+      {
+        "box_target_coverage": {
+          "count": 1979,
+          "rate": 0.9895,
+          "wilson95": [
+            0.9840010980925271,
+            0.9931221126191265
+          ]
+        },
+        "box_positive": {
+          "count": 21,
+          "rate": 0.0105,
+          "wilson95": [
+            0.0068778873808735255,
+            0.015998901907472995
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1889,
+          "rate": 0.9445,
+          "wilson95": [
+            0.9335871935538155,
+            0.9537085514131508
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1971,
+          "rate": 0.9855,
+          "wilson95": [
+            0.9792532244366939,
+            0.9898853226532097
+          ]
+        },
+        "box_positive": {
+          "count": 29,
+          "rate": 0.0145,
+          "wilson95": [
+            0.01011467734679038,
+            0.02074677556330612
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1887,
+          "rate": 0.9435,
+          "wilson95": [
+            0.9325050206793216,
+            0.9527945583822072
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1971,
+          "rate": 0.9855,
+          "wilson95": [
+            0.9792532244366939,
+            0.9898853226532097
+          ]
+        },
+        "box_positive": {
+          "count": 29,
+          "rate": 0.0145,
+          "wilson95": [
+            0.01011467734679038,
+            0.02074677556330612
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1906,
+          "rate": 0.953,
+          "wilson95": [
+            0.9428245575283536,
+            0.9614385976348312
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "mode": "production",
+    "name": "boundary",
+    "noise": 0.0,
+    "repeats": 2000,
+    "bootstrap": 999,
+    "oracle_lag": 80,
+    "all_nonnegative_pilot_count": 0,
+    "method_failure_count": [
+      0,
+      0,
+      0
+    ],
+    "actual_samples": 2724,
+    "actual_grid_span_s": 0.9993409999999999,
+    "nominal_record_s": 1.0,
+    "protocols": [
+      "pilot25_test75",
+      "oracle_test75",
+      "oracle_test100"
+    ],
+    "summaries": [
+      {
+        "box_target_coverage": {
+          "count": 1985,
+          "rate": 0.9925,
+          "wilson95": [
+            0.9876620858637754,
+            0.9954496225641908
+          ]
+        },
+        "box_positive": {
+          "count": 15,
+          "rate": 0.0075,
+          "wilson95": [
+            0.0045503774358092875,
+            0.01233791413622475
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1975,
+          "rate": 0.9875,
+          "wilson95": [
+            0.9816119602893497,
+            0.9915189186114289
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1992,
+          "rate": 0.996,
+          "wilson95": [
+            0.9921265357039624,
+            0.9979717533930348
+          ]
+        },
+        "box_positive": {
+          "count": 8,
+          "rate": 0.004,
+          "wilson95": [
+            0.002028246606965206,
+            0.0078734642960376
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1980,
+          "rate": 0.99,
+          "wilson95": [
+            0.984604061540925,
+            0.9935172321234472
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1995,
+          "rate": 0.9975,
+          "wilson95": [
+            0.9941608466835675,
+            0.9989316912715861
+          ]
+        },
+        "box_positive": {
+          "count": 5,
+          "rate": 0.0025,
+          "wilson95": [
+            0.0010683087284139381,
+            0.005839153316432626
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1987,
+          "rate": 0.9935,
+          "wilson95": [
+            0.9889104708274777,
+            0.9961974035059259
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "mode": "production",
+    "name": "boundary",
+    "noise": 0.3,
+    "repeats": 2000,
+    "bootstrap": 999,
+    "oracle_lag": 80,
+    "all_nonnegative_pilot_count": 0,
+    "method_failure_count": [
+      0,
+      0,
+      0
+    ],
+    "actual_samples": 2724,
+    "actual_grid_span_s": 0.9993409999999999,
+    "nominal_record_s": 1.0,
+    "protocols": [
+      "pilot25_test75",
+      "oracle_test75",
+      "oracle_test100"
+    ],
+    "summaries": [
+      {
+        "box_target_coverage": {
+          "count": 1970,
+          "rate": 0.985,
+          "wilson95": [
+            0.9786675621742915,
+            0.9894729019628932
+          ]
+        },
+        "box_positive": {
+          "count": 30,
+          "rate": 0.015,
+          "wilson95": [
+            0.010527098037106787,
+            0.02133243782570845
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1885,
+          "rate": 0.9425,
+          "wilson95": [
+            0.931423726189517,
+            0.9518796869665743
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1965,
+          "rate": 0.9825,
+          "wilson95": [
+            0.9757598023331724,
+            0.9873902470404188
+          ]
+        },
+        "box_positive": {
+          "count": 35,
+          "rate": 0.0175,
+          "wilson95": [
+            0.012609752959581323,
+            0.024240197666827657
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1888,
+          "rate": 0.944,
+          "wilson95": [
+            0.9330459959530122,
+            0.9532516660612351
+          ]
+        }
+      },
+      {
+        "box_target_coverage": {
+          "count": 1967,
+          "rate": 0.9835,
+          "wilson95": [
+            0.9769190388862821,
+            0.9882271763927466
+          ]
+        },
+        "box_positive": {
+          "count": 33,
+          "rate": 0.0165,
+          "wilson95": [
+            0.011772823607253478,
+            0.023080961113718004
+          ]
+        },
+        "covariance_box_coverage": {
+          "count": 1889,
+          "rate": 0.9445,
+          "wilson95": [
+            0.9335871935538155,
+            0.9537085514131508
+          ]
+        }
+      }
+    ]
+  }
+]

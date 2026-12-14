@@ -1,0 +1,41 @@
+{
+  "production_measurement_dt0.1_avg0_noise0.0.npz": {
+    "target_coverage": 0.93,
+    "joint_coverage": 0.902
+  },
+  "expected_count": 3.5433308120817313,
+  "by_count": {
+    "0": {
+      "datasets": 38,
+      "misses": 38,
+      "median_covariance_halfwidth": 0.0022196304813826328
+    },
+    "1": {
+      "datasets": 111,
+      "misses": 29,
+      "median_covariance_halfwidth": 0.0036320395061728355
+    },
+    "2": {
+      "datasets": 165,
+      "misses": 3,
+      "median_covariance_halfwidth": 0.00442453333333333
+    },
+    "3+": {
+      "datasets": 686,
+      "misses": 0,
+      "median_covariance_halfwidth": 0.00595714144683767
+    }
+  },
+  "production_measurement_dt0.1_avg0_noise0.3.npz": {
+    "target_coverage": 0.985,
+    "joint_coverage": 0.943
+  },
+  "production_measurement_dt0.1_avg1_noise0.0.npz": {
+    "target_coverage": 0.983,
+    "joint_coverage": 0.941
+  },
+  "production_measurement_dt0.1_avg1_noise0.3.npz": {
+    "target_coverage": 0.984,
+    "joint_coverage": 0.946
+  }
+}

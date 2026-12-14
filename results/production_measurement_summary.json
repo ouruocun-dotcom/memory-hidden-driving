@@ -1,0 +1,1034 @@
+[
+  {
+    "mode": "production",
+    "dt": 0.001,
+    "exposure": 0.0,
+    "noise": 0.0,
+    "repeats": 1000,
+    "bootstrap": 999,
+    "seed": 2026120801000,
+    "mean": 0.07245259820643264,
+    "latent_variance": 0.06720321921956988,
+    "binned_variance": 0.06720321921956988,
+    "nominal_total_molecule_s": 100.0,
+    "pilot_molecules": 25,
+    "test_molecules": 75,
+    "lag_candidates": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "positive": {
+      "count": 801,
+      "rate": 0.801,
+      "wilson95": [
+        0.7751234971811176,
+        0.8245727942105785
+      ]
+    },
+    "proxy_target_coverage": {
+      "count": 981,
+      "rate": 0.981,
+      "wilson95": [
+        0.9705155440876871,
+        0.987803114249209
+      ]
+    },
+    "joint_box_coverage": {
+      "count": 937,
+      "rate": 0.937,
+      "wilson95": [
+        0.9202050762953545,
+        0.9504503367882707
+      ]
+    },
+    "method_failures": 0,
+    "dmu_quantiles": [
+      0.0,
+      0.6939658222219471,
+      0.9221445012790377
+    ],
+    "oracle_population_proxy_nu": 0.04529305106259167,
+    "npz": "production_measurement_dt0.001_avg0_noise0.0.npz"
+  },
+  {
+    "mode": "production",
+    "dt": 0.001,
+    "exposure": 0.0,
+    "noise": 0.3,
+    "repeats": 1000,
+    "bootstrap": 999,
+    "seed": 2026120901000,
+    "mean": 0.07245259820643264,
+    "latent_variance": 0.06720321921956988,
+    "binned_variance": 0.06720321921956988,
+    "nominal_total_molecule_s": 100.0,
+    "pilot_molecules": 25,
+    "test_molecules": 75,
+    "lag_candidates": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "positive": {
+      "count": 234,
+      "rate": 0.234,
+      "wilson95": [
+        0.20880800256185145,
+        0.2612278329524638
+      ]
+    },
+    "proxy_target_coverage": {
+      "count": 983,
+      "rate": 0.983,
+      "wilson95": [
+        0.9729440411597704,
+        0.9893593101431836
+      ]
+    },
+    "joint_box_coverage": {
+      "count": 934,
+      "rate": 0.934,
+      "wilson95": [
+        0.9168907240940246,
+        0.9477876495405139
+      ]
+    },
+    "method_failures": 0,
+    "dmu_quantiles": [
+      0.0,
+      0.0,
+      0.6021271277711094
+    ],
+    "oracle_population_proxy_nu": 0.04529305106259167,
+    "npz": "production_measurement_dt0.001_avg0_noise0.3.npz"
+  },
+  {
+    "mode": "production",
+    "dt": 0.001,
+    "exposure": 0.001,
+    "noise": 0.0,
+    "repeats": 1000,
+    "bootstrap": 999,
+    "seed": 2026121801000,
+    "mean": 0.07245259820643264,
+    "latent_variance": 0.06720321921956988,
+    "binned_variance": 0.054043013724859854,
+    "nominal_total_molecule_s": 100.0,
+    "pilot_molecules": 25,
+    "test_molecules": 75,
+    "lag_candidates": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "positive": {
+      "count": 873,
+      "rate": 0.873,
+      "wilson95": [
+        0.850925247428215,
+        0.8922199907415611
+      ]
+    },
+    "proxy_target_coverage": {
+      "count": 986,
+      "rate": 0.986,
+      "wilson95": [
+        0.9766379658824648,
+        0.991642424869576
+      ]
+    },
+    "joint_box_coverage": {
+      "count": 940,
+      "rate": 0.94,
+      "wilson95": [
+        0.9235289252086439,
+        0.9531035273240677
+      ]
+    },
+    "method_failures": 0,
+    "dmu_quantiles": [
+      0.0,
+      0.7345942772516469,
+      0.9277959548747761
+    ],
+    "oracle_population_proxy_nu": 0.04458407591216133,
+    "npz": "production_measurement_dt0.001_avg1_noise0.0.npz"
+  },
+  {
+    "mode": "production",
+    "dt": 0.001,
+    "exposure": 0.001,
+    "noise": 0.3,
+    "repeats": 1000,
+    "bootstrap": 999,
+    "seed": 2026121901000,
+    "mean": 0.07245259820643264,
+    "latent_variance": 0.06720321921956988,
+    "binned_variance": 0.054043013724859854,
+    "nominal_total_molecule_s": 100.0,
+    "pilot_molecules": 25,
+    "test_molecules": 75,
+    "lag_candidates": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "positive": {
+      "count": 267,
+      "rate": 0.267,
+      "wilson95": [
+        0.24051036845887946,
+        0.2952729009953891
+      ]
+    },
+    "proxy_target_coverage": {
+      "count": 990,
+      "rate": 0.99,
+      "wilson95": [
+        0.9816905311296855,
+        0.9945592455544707
+      ]
+    },
+    "joint_box_coverage": {
+      "count": 944,
+      "rate": 0.944,
+      "wilson95": [
+        0.9279766518502695,
+        0.9566251866145576
+      ]
+    },
+    "method_failures": 0,
+    "dmu_quantiles": [
+      0.0,
+      0.0,
+      0.6260372189165645
+    ],
+    "oracle_population_proxy_nu": 0.04458407591216133,
+    "npz": "production_measurement_dt0.001_avg1_noise0.3.npz"
+  },
+  {
+    "mode": "production",
+    "dt": 0.01,
+    "exposure": 0.0,
+    "noise": 0.0,
+    "repeats": 1000,
+    "bootstrap": 999,
+    "seed": 2026130801000,
+    "mean": 0.07245259820643264,
+    "latent_variance": 0.06720321921956988,
+    "binned_variance": 0.06720321921956988,
+    "nominal_total_molecule_s": 100.0,
+    "pilot_molecules": 25,
+    "test_molecules": 75,
+    "lag_candidates": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "positive": {
+      "count": 113,
+      "rate": 0.113,
+      "wilson95": [
+        0.09484035831643511,
+        0.1341215527513844
+      ]
+    },
+    "proxy_target_coverage": {
+      "count": 980,
+      "rate": 0.98,
+      "wilson95": [
+        0.9693099947702826,
+        0.9870163170835846
+      ]
+    },
+    "joint_box_coverage": {
+      "count": 936,
+      "rate": 0.936,
+      "wilson95": [
+        0.9190992674988261,
+        0.9495637991017702
+      ]
+    },
+    "method_failures": 0,
+    "dmu_quantiles": [
+      0.0,
+      0.0,
+      0.1786014717834244
+    ],
+    "oracle_population_proxy_nu": 0.03448371968576661,
+    "npz": "production_measurement_dt0.01_avg0_noise0.0.npz"
+  },
+  {
+    "mode": "production",
+    "dt": 0.01,
+    "exposure": 0.0,
+    "noise": 0.3,
+    "repeats": 1000,
+    "bootstrap": 999,
+    "seed": 2026130901000,
+    "mean": 0.07245259820643264,
+    "latent_variance": 0.06720321921956988,
+    "binned_variance": 0.06720321921956988,
+    "nominal_total_molecule_s": 100.0,
+    "pilot_molecules": 25,
+    "test_molecules": 75,
+    "lag_candidates": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "positive": {
+      "count": 25,
+      "rate": 0.025,
+      "wilson95": [
+        0.016990131293434248,
+        0.036645289267842926
+      ]
+    },
+    "proxy_target_coverage": {
+      "count": 985,
+      "rate": 0.985,
+      "wilson95": [
+        0.9753990230730936,
+        0.9908890211959183
+      ]
+    },
+    "joint_box_coverage": {
+      "count": 940,
+      "rate": 0.94,
+      "wilson95": [
+        0.9235289252086439,
+        0.9531035273240677
+      ]
+    },
+    "method_failures": 0,
+    "dmu_quantiles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "oracle_population_proxy_nu": 0.03448371968576661,
+    "npz": "production_measurement_dt0.01_avg0_noise0.3.npz"
+  },
+  {
+    "mode": "production",
+    "dt": 0.01,
+    "exposure": 0.01,
+    "noise": 0.0,
+    "repeats": 1000,
+    "bootstrap": 999,
+    "seed": 2026131801000,
+    "mean": 0.07245259820643264,
+    "latent_variance": 0.06720321921956988,
+    "binned_variance": 0.015080507335433445,
+    "nominal_total_molecule_s": 100.0,
+    "pilot_molecules": 25,
+    "test_molecules": 75,
+    "lag_candidates": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "positive": {
+      "count": 58,
+      "rate": 0.058,
+      "wilson95": [
+        0.045133278234998554,
+        0.074249576266232
+      ]
+    },
+    "proxy_target_coverage": {
+      "count": 982,
+      "rate": 0.982,
+      "wilson95": [
+        0.971726744829493,
+        0.9885842599904321
+      ]
+    },
+    "joint_box_coverage": {
+      "count": 940,
+      "rate": 0.94,
+      "wilson95": [
+        0.9235289252086439,
+        0.9531035273240677
+      ]
+    },
+    "method_failures": 0,
+    "dmu_quantiles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "oracle_population_proxy_nu": 0.006087758161512944,
+    "npz": "production_measurement_dt0.01_avg1_noise0.0.npz"
+  },
+  {
+    "mode": "production",
+    "dt": 0.01,
+    "exposure": 0.01,
+    "noise": 0.3,
+    "repeats": 1000,
+    "bootstrap": 999,
+    "seed": 2026131901000,
+    "mean": 0.07245259820643264,
+    "latent_variance": 0.06720321921956988,
+    "binned_variance": 0.015080507335433445,
+    "nominal_total_molecule_s": 100.0,
+    "pilot_molecules": 25,
+    "test_molecules": 75,
+    "lag_candidates": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "positive": {
+      "count": 18,
+      "rate": 0.018,
+      "wilson95": [
+        0.011415740009567932,
+        0.02827325517050701
+      ]
+    },
+    "proxy_target_coverage": {
+      "count": 983,
+      "rate": 0.983,
+      "wilson95": [
+        0.9729440411597704,
+        0.9893593101431836
+      ]
+    },
+    "joint_box_coverage": {
+      "count": 936,
+      "rate": 0.936,
+      "wilson95": [
+        0.9190992674988261,
+        0.9495637991017702
+      ]
+    },
+    "method_failures": 0,
+    "dmu_quantiles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "oracle_population_proxy_nu": 0.006087758161512944,
+    "npz": "production_measurement_dt0.01_avg1_noise0.3.npz"
+  },
+  {
+    "mode": "production",
+    "dt": 0.1,
+    "exposure": 0.0,
+    "noise": 0.0,
+    "repeats": 1000,
+    "bootstrap": 999,
+    "seed": 2026140801000,
+    "mean": 0.07245259820643264,
+    "latent_variance": 0.06720321921956988,
+    "binned_variance": 0.06720321921956988,
+    "nominal_total_molecule_s": 100.0,
+    "pilot_molecules": 25,
+    "test_molecules": 75,
+    "lag_candidates": [
+      1
+    ],
+    "positive": {
+      "count": 70,
+      "rate": 0.07,
+      "wilson95": [
+        0.055776364146294416,
+        0.08751464815128285
+      ]
+    },
+    "proxy_target_coverage": {
+      "count": 930,
+      "rate": 0.93,
+      "wilson95": [
+        0.9124853518487173,
+        0.9442236358537057
+      ]
+    },
+    "joint_box_coverage": {
+      "count": 902,
+      "rate": 0.902,
+      "wilson95": [
+        0.8820052977009647,
+        0.9189179884766492
+      ]
+    },
+    "method_failures": 0,
+    "dmu_quantiles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "oracle_population_proxy_nu": 1.7859092353398786e-10,
+    "npz": "production_measurement_dt0.1_avg0_noise0.0.npz"
+  },
+  {
+    "mode": "production",
+    "dt": 0.1,
+    "exposure": 0.0,
+    "noise": 0.3,
+    "repeats": 1000,
+    "bootstrap": 999,
+    "seed": 2026140901000,
+    "mean": 0.07245259820643264,
+    "latent_variance": 0.06720321921956988,
+    "binned_variance": 0.06720321921956988,
+    "nominal_total_molecule_s": 100.0,
+    "pilot_molecules": 25,
+    "test_molecules": 75,
+    "lag_candidates": [
+      1
+    ],
+    "positive": {
+      "count": 15,
+      "rate": 0.015,
+      "wilson95": [
+        0.009110978804081793,
+        0.024600976926906472
+      ]
+    },
+    "proxy_target_coverage": {
+      "count": 985,
+      "rate": 0.985,
+      "wilson95": [
+        0.9753990230730936,
+        0.9908890211959183
+      ]
+    },
+    "joint_box_coverage": {
+      "count": 943,
+      "rate": 0.943,
+      "wilson95": [
+        0.9268629323405146,
+        0.9557465596412837
+      ]
+    },
+    "method_failures": 0,
+    "dmu_quantiles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "oracle_population_proxy_nu": 1.7859092353398786e-10,
+    "npz": "production_measurement_dt0.1_avg0_noise0.3.npz"
+  },
+  {
+    "mode": "production",
+    "dt": 0.1,
+    "exposure": 0.1,
+    "noise": 0.0,
+    "repeats": 1000,
+    "bootstrap": 999,
+    "seed": 2026141801000,
+    "mean": 0.07245259820643264,
+    "latent_variance": 0.06720321921956988,
+    "binned_variance": 0.0014942728713578848,
+    "nominal_total_molecule_s": 100.0,
+    "pilot_molecules": 25,
+    "test_molecules": 75,
+    "lag_candidates": [
+      1
+    ],
+    "positive": {
+      "count": 20,
+      "rate": 0.02,
+      "wilson95": [
+        0.012983682916415289,
+        0.030690005229717432
+      ]
+    },
+    "proxy_target_coverage": {
+      "count": 983,
+      "rate": 0.983,
+      "wilson95": [
+        0.9729440411597704,
+        0.9893593101431836
+      ]
+    },
+    "joint_box_coverage": {
+      "count": 941,
+      "rate": 0.941,
+      "wilson95": [
+        0.9246390972285413,
+        0.9539857017871992
+      ]
+    },
+    "method_failures": 0,
+    "dmu_quantiles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "oracle_population_proxy_nu": 0.00010737325821474617,
+    "npz": "production_measurement_dt0.1_avg1_noise0.0.npz"
+  },
+  {
+    "mode": "production",
+    "dt": 0.1,
+    "exposure": 0.1,
+    "noise": 0.3,
+    "repeats": 1000,
+    "bootstrap": 999,
+    "seed": 2026141901000,
+    "mean": 0.07245259820643264,
+    "latent_variance": 0.06720321921956988,
+    "binned_variance": 0.0014942728713578848,
+    "nominal_total_molecule_s": 100.0,
+    "pilot_molecules": 25,
+    "test_molecules": 75,
+    "lag_candidates": [
+      1
+    ],
+    "positive": {
+      "count": 16,
+      "rate": 0.016,
+      "wilson95": [
+        0.00987224200227752,
+        0.025832060211739637
+      ]
+    },
+    "proxy_target_coverage": {
+      "count": 984,
+      "rate": 0.984,
+      "wilson95": [
+        0.9741679397882604,
+        0.9901277579977225
+      ]
+    },
+    "joint_box_coverage": {
+      "count": 946,
+      "rate": 0.946,
+      "wilson95": [
+        0.930207845153948,
+        0.9583786862769369
+      ]
+    },
+    "method_failures": 0,
+    "dmu_quantiles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "oracle_population_proxy_nu": 0.00010737325821474617,
+    "npz": "production_measurement_dt0.1_avg1_noise0.3.npz"
+  }
+]
